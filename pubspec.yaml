@@ -1,7 +1,10 @@
+# Dart 套件名稱，與桌面 APP 名稱不同，不可任意改名。
 name: fruit_ai
+# 專案描述資訊。
 description: "Fruit AI V3.0"
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
+# 禁止誤發布至 pub.dev；不影響 GitHub 上傳。
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 
 # The following defines the version and build number for your application.
@@ -16,8 +19,10 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 # https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
 # In Windows, build-name is used as the major, minor, and patch parts
 # of the product and file versions while build-number is used as the build suffix.
+# 3.0.0 為顯示版本，+3 為 Android 建置版本號。
 version: 3.0.0+3
 
+# Dart SDK 版本限制。
 environment:
   sdk: ^3.14.0
 
@@ -27,19 +32,27 @@ environment:
 # dependencies can be manually updated by changing the version numbers below to
 # the latest version available on pub.dev. To see which dependencies have newer
 # versions available, run `flutter pub outdated`.
+# 執行時所需套件，flutter pub get 依此解析。
 dependencies:
   flutter:
     sdk: flutter
+  # 既有 Material UI 套件依賴，保留原版本。
   material_ui: ^1.1.0
 
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
+  # iOS 風格圖示資源。
   cupertino_icons: ^1.0.8
+  # HTTP GET、POST 與 multipart 圖片上傳。
   http: ^1.6.0
+  # 呼叫相機與相簿選圖。
   image_picker: ^1.2.4
+  # 本機鍵值儲存，用於歷史紀錄 JSON。
   shared_preferences: ^2.5.6
+  # 取得 APP 專用資料夾，儲存標註圖片。
   path_provider: ^2.1.6
 
+# 開發及測試使用的套件。
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -49,6 +62,7 @@ dev_dependencies:
   # activated in the `analysis_options.yaml` file located at the root of your
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
+  # Dart 靜態分析規則。
   flutter_lints: ^6.0.0
 
 # For information on the generic Dart part of this file, see the
@@ -60,6 +74,7 @@ flutter:
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in
   # the material Icons class.
+  # 包含 Material Icons 圖示字型。
   uses-material-design: true
 
   # To add assets to your application, add an assets section, like this:
